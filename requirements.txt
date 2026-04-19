@@ -1,0 +1,29 @@
+# =========================
+# CORE LLM STACK (REQUIRED)
+# =========================
+langchain
+langchain-core
+langchain-groq
+langgraph
+groq
+
+# =========================
+# ENVIRONMENT
+# =========================
+python-dotenv
+
+# =========================
+# FILE HANDLING (REQUIRED)
+# =========================
+PyPDF2
+python-docx
+
+# =========================
+# HTTP / WEB (REQUIRED)
+# =========================
+requests
+
+# =========================
+# DATA VALIDATION (USED BY LANGCHAIN)
+# =========================
+pydantic

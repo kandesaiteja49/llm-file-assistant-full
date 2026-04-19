@@ -1,0 +1,3 @@
+Alex Kumar
+Skills: SQL, Python
+Experience: Data analysis
